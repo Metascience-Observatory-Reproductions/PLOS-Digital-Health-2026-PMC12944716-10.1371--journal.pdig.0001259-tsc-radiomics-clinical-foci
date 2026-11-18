@@ -223,3 +223,7 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "This work was supported by the National Natural Science Foundation of China (Grant numbers: 82171448 to SL, Grant numbers: 82201613 to ZW), Natural Science Foundation of Chongqing (Grant number: CSTB2022NSCQ-MSX1550 to ZW), Chongqing medical scientific research project (Grant number: 2024QNXM001 to ZW) and UCB Foundation of China Association Against Epilepsy (Grant number: CU-2024-021 to ZW)."
+
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
